@@ -1,0 +1,33 @@
+.display {
+    border: 5px solid black;
+    width: 500px;
+    color: black;
+    background-color: #8686Ac;
+    margin-top: 60px;
+    margin-bottom: 60px;
+    min-height: 65vh;
+    border-radius: 10px;
+    padding: 100px;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    width: 100%;
+    flex: 1;
+    background-color: rgb(116, 107, 145);
+}
+
+.display input {
+    width: 350px;
+    height: 45px;
+    border-radius: 5px;
+    font-size: 20px;
+    padding: 0 10px;
+    box-sizing: border-box;
+}
+
+.display input[type="submit"] {
+    cursor: pointer;
+}
