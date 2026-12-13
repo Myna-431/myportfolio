@@ -178,9 +178,24 @@ export default function AboutSection() {
         @media (max-width: 560px) {
           .about-highlights {
             grid-template-columns: 1fr;
+            gap: 14px;
           }
           .about-story {
-            padding: 20px;
+            padding: 18px;
+            gap: 16px;
+          }
+          .about-workspace-media {
+            height: 168px;
+          }
+          .about-highlight-card {
+            padding: 18px;
+          }
+          .about-paragraph {
+            font-size: 0.95rem;
+          }
+          .about-quote-bar {
+            padding: 12px 14px;
+            font-size: 0.86rem;
           }
         }
       `}</style>

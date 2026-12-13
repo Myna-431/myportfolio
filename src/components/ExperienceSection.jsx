@@ -167,18 +167,24 @@ export default function ExperienceSection() {
 
         @media (max-width: 640px) {
           .timeline-wrapper {
-            padding-left: 26px;
+            padding-left: 22px;
+            gap: 20px;
           }
           .timeline-spine {
-            left: 10px;
+            left: 9px;
           }
           .timeline-node {
-            left: -26px;
-            width: 24px;
-            height: 24px;
+            left: -22px;
+            width: 22px;
+            height: 22px;
+            top: 20px;
           }
           .timeline-card {
-            padding: 22px;
+            padding: 18px;
+            gap: 14px;
+          }
+          .timeline-role {
+            font-size: 1.1rem;
           }
           .timeline-meta {
             align-items: flex-start;

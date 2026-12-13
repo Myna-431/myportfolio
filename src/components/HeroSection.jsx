@@ -354,44 +354,90 @@ export default function HeroSection({ onOpenResume }) {
         }
 
         @media (max-width: 960px) {
+          .hero-section {
+            min-height: auto;
+            padding: 96px 0 56px;
+          }
           .hero-grid {
             grid-template-columns: 1fr;
-            gap: 48px;
+            gap: 38px;
             text-align: center;
           }
           .hero-copy {
             align-items: center;
+            gap: 16px;
           }
           .hero-actions,
           .hero-meta {
             justify-content: center;
           }
           .hero-visual-stage {
-            min-height: 360px;
+            min-height: 310px;
+            overflow: hidden;
           }
           .hero-profile-wrapper {
-            width: 260px;
-            height: 260px;
+            width: 240px;
+            height: 240px;
           }
           .hero-profile-frame {
-            width: 246px;
-            height: 246px;
+            width: 226px;
+            height: 226px;
           }
           .hero-float-top {
-            right: -8px;
+            right: -6px;
+            top: 4px;
           }
           .hero-float-bottom {
-            left: -8px;
+            left: -6px;
+            bottom: 8px;
           }
           .hero-stats-strip {
+            margin-top: 38px;
             grid-template-columns: repeat(2, 1fr);
-            gap: 20px;
+            gap: 16px;
+            padding: 18px 16px;
           }
         }
 
-        @media (max-width: 520px) {
-          .hero-stats-strip {
-            grid-template-columns: 1fr;
+        @media (max-width: 480px) {
+          .hero-badge {
+            font-size: 0.7rem;
+            padding: 6px 12px;
+          }
+          .hero-intro {
+            font-size: 0.96rem;
+          }
+          .hero-actions {
+            width: 100%;
+          }
+          .hero-actions .btn {
+            flex: 1 1 135px;
+          }
+          .hero-profile-wrapper {
+            width: 210px;
+            height: 210px;
+          }
+          .hero-profile-frame {
+            width: 198px;
+            height: 198px;
+          }
+          .hero-float-card {
+            font-size: 0.7rem;
+            padding: 6px 10px;
+          }
+          .hero-float-top {
+            right: -4px;
+            top: 0;
+          }
+          .hero-float-bottom {
+            left: -4px;
+            bottom: 4px;
+          }
+          .hero-stat-value {
+            font-size: 1.25rem;
+          }
+          .hero-stat-label {
+            font-size: 0.76rem;
           }
         }
       `}</style>

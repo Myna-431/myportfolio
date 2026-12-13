@@ -36,17 +36,20 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 88px;
+  scroll-padding-top: 76px;
   background-color: var(--bg-void);
   color: var(--text-primary);
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+  max-width: 100%;
 }
 
 body {
   margin: 0;
   min-height: 100vh;
+  max-width: 100%;
   background:
     radial-gradient(ellipse 75% 45% at 12% -8%, rgba(16, 185, 129, 0.13), transparent 58%),
     radial-gradient(ellipse 55% 42% at 88% 10%, rgba(245, 158, 11, 0.09), transparent 55%),
@@ -115,10 +118,18 @@ button {
 
 @media (max-width: 768px) {
   .section {
-    padding: 74px 0;
+    padding: 64px 0;
   }
   .container {
-    padding: 0 18px;
+    padding: 0 16px;
+  }
+  .section-header {
+    margin-bottom: 34px;
+    gap: 10px;
+  }
+  .btn {
+    min-height: 44px;
+    padding: 12px 20px;
   }
 }
 

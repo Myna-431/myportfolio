@@ -137,6 +137,20 @@ export default function EducationSection() {
         @media (max-width: 960px) {
           .education-grid {
             grid-template-columns: 1fr;
+            gap: 18px;
+          }
+        }
+
+        @media (max-width: 480px) {
+          .education-card {
+            padding: 20px;
+            gap: 12px;
+          }
+          .education-degree {
+            font-size: 1.08rem;
+          }
+          .education-top {
+            flex-wrap: wrap;
           }
         }
       `}</style>

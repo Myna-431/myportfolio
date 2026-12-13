@@ -225,6 +225,31 @@ export default function ProjectsSection() {
         @media (max-width: 860px) {
           .projects-grid {
             grid-template-columns: 1fr;
+            gap: 20px;
+          }
+        }
+
+        @media (max-width: 480px) {
+          .project-media {
+            height: 185px;
+          }
+          .project-content {
+            padding: 20px;
+            gap: 14px;
+          }
+          .project-title {
+            font-size: 1.24rem;
+          }
+          .project-actions {
+            flex-wrap: wrap;
+          }
+          .project-btn {
+            min-width: 120px;
+          }
+          .project-role-pill,
+          .project-metric-pill {
+            font-size: 0.68rem;
+            padding: 4px 9px;
           }
         }
       `}</style>

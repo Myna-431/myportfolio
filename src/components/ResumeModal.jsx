@@ -214,6 +214,26 @@ export default function ResumeModal({ open, onClose }) {
           border: 1px solid rgba(148, 163, 184, 0.16);
           color: var(--text-primary);
         }
+        @media (max-width: 640px) {
+          .resume-backdrop {
+            padding: 10px;
+          }
+          .resume-modal {
+            max-height: 92vh;
+          }
+          .resume-modal-header {
+            padding: 14px 16px;
+            flex-wrap: wrap;
+            gap: 10px;
+          }
+          .resume-modal-body {
+            padding: 18px 16px;
+            gap: 18px;
+          }
+          .resume-contact-meta {
+            align-items: flex-start;
+          }
+        }
       `}</style>
     </div>
   );

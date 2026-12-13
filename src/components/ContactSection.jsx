@@ -275,6 +275,8 @@ export default function ContactSection() {
           font-size: 0.94rem;
           font-weight: 500;
           color: var(--text-primary);
+          word-break: break-word;
+          overflow-wrap: anywhere;
         }
 
         .contact-form-card {
@@ -373,6 +375,27 @@ export default function ContactSection() {
         @media (max-width: 880px) {
           .contact-grid {
             grid-template-columns: 1fr;
+            gap: 20px;
+          }
+        }
+
+        @media (max-width: 480px) {
+          .contact-info-card,
+          .contact-form-card {
+            padding: 20px;
+            gap: 20px;
+          }
+          .contact-cta-heading {
+            font-size: 1.24rem;
+          }
+          .contact-link-item {
+            padding: 12px;
+            gap: 12px;
+          }
+          .form-field input,
+          .form-field textarea {
+            font-size: 16px;
+            padding: 12px 14px;
           }
         }
       `}</style>

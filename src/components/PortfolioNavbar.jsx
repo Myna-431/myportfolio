@@ -54,15 +54,7 @@ export default function PortfolioNavbar() {
 
   return (
     <header
-      style={{
-        position: 'fixed',
-        top: 0,
-        left: 0,
-        right: 0,
-        zIndex: 50,
-        padding: scrolled ? '12px 20px' : '18px 20px',
-        transition: 'padding 0.3s ease',
-      }}
+      className={`site-header ${scrolled ? 'is-scrolled' : ''}`}
     >
       <nav
         aria-label="Primary navigation"
@@ -171,6 +163,18 @@ export default function PortfolioNavbar() {
       )}
 
       <style>{`
+        .site-header {
+          position: fixed;
+          top: 0;
+          left: 0;
+          right: 0;
+          z-index: 50;
+          padding: 18px 20px;
+          transition: padding 0.3s ease;
+        }
+        .site-header.is-scrolled {
+          padding: 12px 20px;
+        }
         .nav-desktop-links {
           display: flex;
           align-items: center;
@@ -209,9 +213,14 @@ export default function PortfolioNavbar() {
           display: flex;
           flex-direction: column;
           gap: 6px;
+          max-height: calc(100vh - 90px);
+          overflow-y: auto;
         }
         .nav-mobile-link {
-          padding: 11px 14px;
+          padding: 12px 14px;
+          min-height: 44px;
+          display: flex;
+          align-items: center;
           border-radius: 10px;
           font-weight: 500;
           color: var(--text-secondary);
@@ -226,6 +235,16 @@ export default function PortfolioNavbar() {
           }
           .nav-mobile-toggle {
             display: inline-flex;
+            min-width: 40px;
+            min-height: 40px;
+            align-items: center;
+            justify-content: center;
+          }
+        }
+        @media (max-width: 520px) {
+          .site-header,
+          .site-header.is-scrolled {
+            padding: 10px 12px;
           }
         }
       `}</style>

@@ -104,7 +104,7 @@ export default function SkillsSection() {
       <style>{`
         .skills-grid {
           display: grid;
-          grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+          grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
           gap: 24px;
         }
 
@@ -208,6 +208,20 @@ export default function SkillsSection() {
 
         .skill-card:hover .skill-node.is-lit {
           animation: pulseGlow 2.2s ease-in-out infinite;
+        }
+
+        @media (max-width: 640px) {
+          .skills-grid {
+            grid-template-columns: 1fr;
+            gap: 16px;
+          }
+          .skill-card {
+            padding: 20px;
+            gap: 14px;
+          }
+          .skill-item-row {
+            padding: 10px 12px;
+          }
         }
       `}</style>
     </section>

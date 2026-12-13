@@ -101,6 +101,16 @@ export default function Footer() {
           border-color: rgba(45, 212, 191, 0.45);
           transform: translateY(-2px);
         }
+        @media (max-width: 600px) {
+          .footer-inner {
+            flex-direction: column;
+            text-align: center;
+          }
+          .footer-brand {
+            flex-wrap: wrap;
+            justify-content: center;
+          }
+        }
       `}</style>
     </footer>
   );
